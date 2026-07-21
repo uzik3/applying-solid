@@ -1,0 +1,4 @@
+interface:
+  display_name: "Applying SOLID"
+  short_description: "Apply SOLID with evidence, minimal seams, and tests"
+  default_prompt: "Use $applying-solid to review and improve this code with evidence-based SOLID decisions."
